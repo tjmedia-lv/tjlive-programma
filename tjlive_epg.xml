@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-02T04:06:30+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-02T09:36:35+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -1275,7 +1275,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209143200 +0000" stop="20261209150000 +0000">
+  <programme channel="tj-live" start="20261209143200 +0000" stop="20261209170000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1283,7 +1283,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209150000 +0000" stop="20261209174600 +0000">
+  <programme channel="tj-live" start="20261209170000 +0000" stop="20261209194600 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ogre - TalTech/Alexela</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">Tiešraide.</desc>
@@ -1293,21 +1293,18 @@
     <country>Estonia</country>
     <live />
   </programme>
-  <programme channel="tj-live" start="20261209174600 +0000" stop="20261209194300 +0000">
-    <title lang="lv">IFF Men's WFC 2026: Latvia - Finland</title>
-    <desc lang="lv">08.12.26</desc>
+  <programme channel="tj-live" start="20261209194600 +0000" stop="20261209212200 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209194300 +0000" stop="20261209214000 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Zeļļi - VEF Rīga</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">06.12.26</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
-    <country>Latvia</country>
-    <country>Estonia</country>
+  <programme channel="tj-live" start="20261209212200 +0000" stop="20261209214000 +0000">
+    <title lang="lv">tJ MEDIA sporta atskats</title>
+    <desc lang="lv">tJ MEDIA sporta tiešraižu un ierakstu atskats.</desc>
+    <category lang="lv">raidījums</category>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261209214000 +0000" stop="20261209233700 +0000">
