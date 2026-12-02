@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-01T22:06:26+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-02T03:06:30+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -198,8 +198,8 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261202104600 +0000" stop="20261202124300 +0000">
-    <title lang="lv">ARVIS: Podcast birojā</title>
-    <desc lang="lv">30.11.26</desc>
+    <title lang="lv">WBBL: TTT Rīga - Sbk Liepāja/Lsss</title>
+    <desc lang="lv">28.11.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
