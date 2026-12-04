@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-04T13:26:11+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-04T17:12:15+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -344,14 +344,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261205040000 +0000" stop="20261205055700 +0000">
+  <programme channel="tj-live" start="20261205040000 +0000" stop="20261205055600 +0000">
     <title lang="lv">WBBL: TTT Rīga - Sbk Liepāja/Lsss</title>
     <desc lang="lv">28.11.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261205055700 +0000" stop="20261205060200 +0000">
+  <programme channel="tj-live" start="20261205055600 +0000" stop="20261205060200 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -359,7 +359,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261205060200 +0000" stop="20261205084300 +0000">
+  <programme channel="tj-live" start="20261205060200 +0000" stop="20261205084200 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: VEF Rīga - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -369,7 +369,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261205084300 +0000" stop="20261205084900 +0000">
+  <programme channel="tj-live" start="20261205084200 +0000" stop="20261205084900 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -377,7 +377,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261205084900 +0000" stop="20261205110000 +0000">
+  <programme channel="tj-live" start="20261205084900 +0000" stop="20261205105900 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Zeļļi - BC Pärnu</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -387,7 +387,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261205110000 +0000" stop="20261205110500 +0000">
+  <programme channel="tj-live" start="20261205105900 +0000" stop="20261205110500 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -404,7 +404,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261205115500 +0000" stop="20261205135500 +0000">
+  <programme channel="tj-live" start="20261205115500 +0000" stop="20261205135400 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - Latvijas Universitāte</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -414,7 +414,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261205135500 +0000" stop="20261205140100 +0000">
+  <programme channel="tj-live" start="20261205135400 +0000" stop="20261205140100 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -422,7 +422,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261205140100 +0000" stop="20261205164200 +0000">
+  <programme channel="tj-live" start="20261205140100 +0000" stop="20261205164100 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: VEF Rīga - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -432,7 +432,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261205164200 +0000" stop="20261205170000 +0000">
+  <programme channel="tj-live" start="20261205164100 +0000" stop="20261205170000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -533,7 +533,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261206040000 +0000" stop="20261206064100 +0000">
+  <programme channel="tj-live" start="20261206040000 +0000" stop="20261206064000 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: VEF Rīga - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -543,7 +543,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261206064100 +0000" stop="20261206070800 +0000">
+  <programme channel="tj-live" start="20261206064000 +0000" stop="20261206070800 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -551,7 +551,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261206070800 +0000" stop="20261206090800 +0000">
+  <programme channel="tj-live" start="20261206070800 +0000" stop="20261206090700 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - Latvijas Universitāte</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -561,7 +561,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261206090800 +0000" stop="20261206093600 +0000">
+  <programme channel="tj-live" start="20261206090700 +0000" stop="20261206093600 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -569,7 +569,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261206093600 +0000" stop="20261206114700 +0000">
+  <programme channel="tj-live" start="20261206093600 +0000" stop="20261206114600 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Zeļļi - BC Pärnu</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -579,7 +579,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261206114700 +0000" stop="20261206115800 +0000">
+  <programme channel="tj-live" start="20261206114600 +0000" stop="20261206115800 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -596,7 +596,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261206124800 +0000" stop="20261206144800 +0000">
+  <programme channel="tj-live" start="20261206124800 +0000" stop="20261206144700 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ogre - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">04.12.26</desc>
@@ -606,7 +606,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261206144800 +0000" stop="20261206153000 +0000">
+  <programme channel="tj-live" start="20261206144700 +0000" stop="20261206153000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -632,11 +632,19 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261206183600 +0000" stop="20261206204700 +0000">
+  <programme channel="tj-live" start="20261206183600 +0000" stop="20261206204600 +0000">
     <title lang="lv">IFF Men's WFC 2026: Norway - Latvia</title>
     <desc lang="lv">05.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261206204600 +0000" stop="20261206204700 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261206204700 +0000" stop="20261206224700 +0000">
@@ -680,7 +688,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261207040000 +0000" stop="20261207064100 +0000">
+  <programme channel="tj-live" start="20261207040000 +0000" stop="20261207064000 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: VEF Rīga - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -690,7 +698,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261207064100 +0000" stop="20261207064600 +0000">
+  <programme channel="tj-live" start="20261207064000 +0000" stop="20261207064600 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -698,7 +706,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261207064600 +0000" stop="20261207085800 +0000">
+  <programme channel="tj-live" start="20261207064600 +0000" stop="20261207085700 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Zeļļi - BC Pärnu</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -708,7 +716,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261207085800 +0000" stop="20261207090300 +0000">
+  <programme channel="tj-live" start="20261207085700 +0000" stop="20261207090300 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -716,7 +724,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261207090300 +0000" stop="20261207110300 +0000">
+  <programme channel="tj-live" start="20261207090300 +0000" stop="20261207110200 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - Latvijas Universitāte</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -726,7 +734,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261207110300 +0000" stop="20261207110900 +0000">
+  <programme channel="tj-live" start="20261207110200 +0000" stop="20261207110900 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -734,14 +742,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261207110900 +0000" stop="20261207132000 +0000">
+  <programme channel="tj-live" start="20261207110900 +0000" stop="20261207131900 +0000">
     <title lang="lv">IFF Men's WFC 2026: Norway - Latvia</title>
     <desc lang="lv">05.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261207132000 +0000" stop="20261207142000 +0000">
+  <programme channel="tj-live" start="20261207131900 +0000" stop="20261207142000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -774,7 +782,7 @@
     <country>Estonia</country>
     <live />
   </programme>
-  <programme channel="tj-live" start="20261207193600 +0000" stop="20261207214800 +0000">
+  <programme channel="tj-live" start="20261207193600 +0000" stop="20261207214600 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Zeļļi - VEF Rīga</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">06.12.26</desc>
@@ -782,6 +790,14 @@
     <category lang="lv">Atkārtojums</category>
     <country>Latvia</country>
     <country>Estonia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261207214600 +0000" stop="20261207214800 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261207214800 +0000" stop="20261207234700 +0000">
@@ -838,7 +854,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261208040000 +0000" stop="20261208064100 +0000">
+  <programme channel="tj-live" start="20261208040000 +0000" stop="20261208064000 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: VEF Rīga - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -848,7 +864,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261208064100 +0000" stop="20261208064600 +0000">
+  <programme channel="tj-live" start="20261208064000 +0000" stop="20261208064600 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -856,7 +872,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261208064600 +0000" stop="20261208085800 +0000">
+  <programme channel="tj-live" start="20261208064600 +0000" stop="20261208085700 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Zeļļi - BC Pärnu</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -866,7 +882,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261208085800 +0000" stop="20261208090300 +0000">
+  <programme channel="tj-live" start="20261208085700 +0000" stop="20261208090300 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -874,7 +890,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261208090300 +0000" stop="20261208110300 +0000">
+  <programme channel="tj-live" start="20261208090300 +0000" stop="20261208110200 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - Latvijas Universitāte</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -884,7 +900,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261208110300 +0000" stop="20261208110900 +0000">
+  <programme channel="tj-live" start="20261208110200 +0000" stop="20261208110900 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -892,14 +908,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261208110900 +0000" stop="20261208132000 +0000">
+  <programme channel="tj-live" start="20261208110900 +0000" stop="20261208131900 +0000">
     <title lang="lv">IFF Men's WFC 2026: Switzerland - Latvia</title>
     <desc lang="lv">06.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261208132000 +0000" stop="20261208132600 +0000">
+  <programme channel="tj-live" start="20261208131900 +0000" stop="20261208132600 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1002,7 +1018,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209040000 +0000" stop="20261209064100 +0000">
+  <programme channel="tj-live" start="20261209040000 +0000" stop="20261209064000 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: VEF Rīga - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -1012,7 +1028,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209064100 +0000" stop="20261209064600 +0000">
+  <programme channel="tj-live" start="20261209064000 +0000" stop="20261209064600 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1020,7 +1036,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209064600 +0000" stop="20261209085800 +0000">
+  <programme channel="tj-live" start="20261209064600 +0000" stop="20261209085700 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Zeļļi - BC Pärnu</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -1030,7 +1046,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209085800 +0000" stop="20261209090300 +0000">
+  <programme channel="tj-live" start="20261209085700 +0000" stop="20261209090300 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1038,7 +1054,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209090300 +0000" stop="20261209110300 +0000">
+  <programme channel="tj-live" start="20261209090300 +0000" stop="20261209110200 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - Latvijas Universitāte</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">02.12.26</desc>
@@ -1048,7 +1064,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209110300 +0000" stop="20261209110900 +0000">
+  <programme channel="tj-live" start="20261209110200 +0000" stop="20261209110900 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1056,7 +1072,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209110900 +0000" stop="20261209132000 +0000">
+  <programme channel="tj-live" start="20261209110900 +0000" stop="20261209131900 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - Keila Basket</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">07.12.26</desc>
@@ -1066,7 +1082,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209132000 +0000" stop="20261209143500 +0000">
+  <programme channel="tj-live" start="20261209131900 +0000" stop="20261209143500 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1110,11 +1126,19 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209194600 +0000" stop="20261209215700 +0000">
+  <programme channel="tj-live" start="20261209194600 +0000" stop="20261209215600 +0000">
     <title lang="lv">IFF Men's WFC 2026: Latvia - Finland</title>
     <desc lang="lv">08.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261209215600 +0000" stop="20261209215700 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261209215700 +0000" stop="20261209235600 +0000">
@@ -1164,7 +1188,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210040000 +0000" stop="20261210060000 +0000">
+  <programme channel="tj-live" start="20261210040000 +0000" stop="20261210055900 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ogre - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">04.12.26</desc>
@@ -1174,7 +1198,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210060000 +0000" stop="20261210060500 +0000">
+  <programme channel="tj-live" start="20261210055900 +0000" stop="20261210060500 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1182,14 +1206,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210060500 +0000" stop="20261210080200 +0000">
+  <programme channel="tj-live" start="20261210060500 +0000" stop="20261210080100 +0000">
     <title lang="lv">IFF Men's WFC 2026: Norway - Latvia</title>
     <desc lang="lv">05.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210080200 +0000" stop="20261210080800 +0000">
+  <programme channel="tj-live" start="20261210080100 +0000" stop="20261210080800 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1197,14 +1221,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210080800 +0000" stop="20261210102100 +0000">
+  <programme channel="tj-live" start="20261210080800 +0000" stop="20261210102000 +0000">
     <title lang="lv">IFF Men's WFC 2026: Switzerland - Latvia</title>
     <desc lang="lv">06.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210102100 +0000" stop="20261210110000 +0000">
+  <programme channel="tj-live" start="20261210102000 +0000" stop="20261210110000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1258,7 +1282,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210191500 +0000" stop="20261210212700 +0000">
+  <programme channel="tj-live" start="20261210191500 +0000" stop="20261210212500 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ogre - TalTech/Alexela</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">09.12.26</desc>
@@ -1266,6 +1290,14 @@
     <category lang="lv">Atkārtojums</category>
     <country>Latvia</country>
     <country>Estonia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261210212500 +0000" stop="20261210212700 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261210212700 +0000" stop="20261210232300 +0000">
@@ -1327,7 +1359,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211040000 +0000" stop="20261211060000 +0000">
+  <programme channel="tj-live" start="20261211040000 +0000" stop="20261211055900 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ogre - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">04.12.26</desc>
@@ -1337,7 +1369,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211060000 +0000" stop="20261211060500 +0000">
+  <programme channel="tj-live" start="20261211055900 +0000" stop="20261211060500 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1345,14 +1377,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211060500 +0000" stop="20261211080200 +0000">
+  <programme channel="tj-live" start="20261211060500 +0000" stop="20261211080100 +0000">
     <title lang="lv">IFF Men's WFC 2026: Norway - Latvia</title>
     <desc lang="lv">05.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211080200 +0000" stop="20261211080800 +0000">
+  <programme channel="tj-live" start="20261211080100 +0000" stop="20261211080800 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1360,14 +1392,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211080800 +0000" stop="20261211102100 +0000">
+  <programme channel="tj-live" start="20261211080800 +0000" stop="20261211102000 +0000">
     <title lang="lv">IFF Men's WFC 2026: Switzerland - Latvia</title>
     <desc lang="lv">06.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211102100 +0000" stop="20261211102700 +0000">
+  <programme channel="tj-live" start="20261211102000 +0000" stop="20261211102700 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1375,14 +1407,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211102700 +0000" stop="20261211123800 +0000">
+  <programme channel="tj-live" start="20261211102700 +0000" stop="20261211123700 +0000">
     <title lang="lv">IFF Men's WFC 2026: ??? Latvia - ???</title>
     <desc lang="lv">09.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211123800 +0000" stop="20261211124400 +0000">
+  <programme channel="tj-live" start="20261211123700 +0000" stop="20261211124400 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1390,7 +1422,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211124400 +0000" stop="20261211144400 +0000">
+  <programme channel="tj-live" start="20261211124400 +0000" stop="20261211144300 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ogre - TalTech/Alexela</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">09.12.26</desc>
@@ -1400,7 +1432,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211144400 +0000" stop="20261211170000 +0000">
+  <programme channel="tj-live" start="20261211144300 +0000" stop="20261211170000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
