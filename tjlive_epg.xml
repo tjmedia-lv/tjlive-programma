@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-05T11:28:15+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-05T18:28:01+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -466,11 +466,19 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261206230100 +0000" stop="20261207011200 +0000">
+  <programme channel="tj-live" start="20261206230100 +0000" stop="20261207010700 +0000">
     <title lang="lv">IFF Men's WFC 2026: Norway - Latvia</title>
     <desc lang="lv">05.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261207010700 +0000" stop="20261207011200 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261207011200 +0000" stop="20261207031200 +0000">
@@ -551,14 +559,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261207110900 +0000" stop="20261207131900 +0000">
+  <programme channel="tj-live" start="20261207110900 +0000" stop="20261207131500 +0000">
     <title lang="lv">IFF Men's WFC 2026: Norway - Latvia</title>
     <desc lang="lv">05.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261207131900 +0000" stop="20261207142000 +0000">
+  <programme channel="tj-live" start="20261207131500 +0000" stop="20261207142000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -991,21 +999,21 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210061400 +0000" stop="20261210081000 +0000">
+  <programme channel="tj-live" start="20261210061400 +0000" stop="20261210082000 +0000">
     <title lang="lv">IFF Men's WFC 2026: Norway - Latvia</title>
     <desc lang="lv">05.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210081000 +0000" stop="20261210102200 +0000">
+  <programme channel="tj-live" start="20261210082000 +0000" stop="20261210103300 +0000">
     <title lang="lv">IFF Men's WFC 2026: Switzerland - Latvia</title>
     <desc lang="lv">06.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210102200 +0000" stop="20261210110000 +0000">
+  <programme channel="tj-live" start="20261210103300 +0000" stop="20261210110000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1146,36 +1154,28 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211061400 +0000" stop="20261211081000 +0000">
+  <programme channel="tj-live" start="20261211061400 +0000" stop="20261211082000 +0000">
     <title lang="lv">IFF Men's WFC 2026: Norway - Latvia</title>
     <desc lang="lv">05.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211081000 +0000" stop="20261211102200 +0000">
+  <programme channel="tj-live" start="20261211082000 +0000" stop="20261211103300 +0000">
     <title lang="lv">IFF Men's WFC 2026: Switzerland - Latvia</title>
     <desc lang="lv">06.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211102200 +0000" stop="20261211102700 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261211102700 +0000" stop="20261211123700 +0000">
+  <programme channel="tj-live" start="20261211103300 +0000" stop="20261211124300 +0000">
     <title lang="lv">IFF Men's WFC 2026: ??? Latvia - ???</title>
     <desc lang="lv">09.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211123700 +0000" stop="20261211124400 +0000">
+  <programme channel="tj-live" start="20261211124300 +0000" stop="20261211124400 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1265,14 +1265,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261212040000 +0000" stop="20261212061000 +0000">
+  <programme channel="tj-live" start="20261212040000 +0000" stop="20261212060700 +0000">
     <title lang="lv">IFF Men's WFC 2026: Norway - Latvia</title>
     <desc lang="lv">05.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261212061000 +0000" stop="20261212063100 +0000">
+  <programme channel="tj-live" start="20261212060700 +0000" stop="20261212063100 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
