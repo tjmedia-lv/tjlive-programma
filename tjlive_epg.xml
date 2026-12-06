@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-06T04:14:09+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-06T09:12:32+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -612,22 +612,14 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261208212700 +0000" stop="20261208232600 +0000">
+  <programme channel="tj-live" start="20261208212700 +0000" stop="20261208233400 +0000">
     <title lang="lv">IFF Men's WFC 2026: Norway - Latvia</title>
     <desc lang="lv">05.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261208232600 +0000" stop="20261208233200 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261208233200 +0000" stop="20261209014600 +0000">
+  <programme channel="tj-live" start="20261208233400 +0000" stop="20261209014800 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ogre - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">04.12.26</desc>
@@ -637,7 +629,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209014600 +0000" stop="20261209034600 +0000">
+  <programme channel="tj-live" start="20261209014800 +0000" stop="20261209034800 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - Keila Basket</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">07.12.26</desc>
@@ -647,9 +639,9 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209034600 +0000" stop="20261209035800 +0000">
-    <title lang="lv">tJ MEDIA sporta atskats</title>
-    <desc lang="lv">tJ MEDIA sporta tiešraižu un ierakstu atskats.</desc>
+  <programme channel="tj-live" start="20261209034800 +0000" stop="20261209035800 +0000">
+    <title lang="lv">tJ MEDIA: basketbola tiešraides aizkulises</title>
+    <desc lang="lv">Kā top basketbola tiešraide: tJ MEDIA komanda, tehnika un darbs aiz kadra.</desc>
     <category lang="lv">raidījums</category>
     <previously-shown />
   </programme>
