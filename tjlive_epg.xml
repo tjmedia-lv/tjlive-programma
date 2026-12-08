@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-08T20:02:03+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-08T21:02:08+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -414,14 +414,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209194600 +0000" stop="20261209215700 +0000">
+  <programme channel="tj-live" start="20261209194600 +0000" stop="20261209220300 +0000">
     <title lang="lv">IFF Men's WFC 2026: Latvia - Finland</title>
     <desc lang="lv">08.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261209215700 +0000" stop="20261210001900 +0000">
+  <programme channel="tj-live" start="20261209220300 +0000" stop="20261210001900 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -653,14 +653,14 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211232600 +0000" stop="20261212013700 +0000">
+  <programme channel="tj-live" start="20261211232600 +0000" stop="20261212014200 +0000">
     <title lang="lv">IFF Men's WFC 2026: Latvia - Finland</title>
     <desc lang="lv">08.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261212013700 +0000" stop="20261212034900 +0000">
+  <programme channel="tj-live" start="20261212014200 +0000" stop="20261212035400 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ventspils - Rīgas Ekselences Juniori</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">08.12.26</desc>
@@ -670,10 +670,12 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261212034900 +0000" stop="20261212040000 +0000">
-    <title lang="lv">tJ MEDIA: basketbola tiešraides aizkulises</title>
-    <desc lang="lv">Kā top basketbola tiešraide: tJ MEDIA komanda, tehnika un darbs aiz kadra.</desc>
-    <category lang="lv">raidījums</category>
+  <programme channel="tj-live" start="20261212035400 +0000" stop="20261212040000 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261212040000 +0000" stop="20261212060700 +0000">
@@ -756,21 +758,20 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261213012500 +0000" stop="20261213033700 +0000">
+  <programme channel="tj-live" start="20261213012500 +0000" stop="20261213034300 +0000">
     <title lang="lv">IFF Men's WFC 2026: Latvia - Finland</title>
     <desc lang="lv">08.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261213033700 +0000" stop="20261213035400 +0000">
-    <title lang="lv">Projekts "Ceļš uz veselību"</title>
-    <sub-title lang="lv">Saruna ar projekta dalībnieku Mārtiņu Orsti</sub-title>
-    <desc lang="lv">Mārtiņš (26 gadi) piecu speciālistu vadībā dodas godīgā un emocionālā ceļojumā uz veselīgāku dzīvi un drošu svara samazināšanu.</desc>
-    <category lang="lv">podkāsts</category>
+  <programme channel="tj-live" start="20261213034300 +0000" stop="20261213035500 +0000">
+    <title lang="lv">tJ MEDIA sporta atskats</title>
+    <desc lang="lv">tJ MEDIA sporta tiešraižu un ierakstu atskats.</desc>
+    <category lang="lv">raidījums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261213035400 +0000" stop="20261213040000 +0000">
+  <programme channel="tj-live" start="20261213035500 +0000" stop="20261213040000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -905,14 +906,14 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261214061900 +0000" stop="20261214083300 +0000">
+  <programme channel="tj-live" start="20261214061900 +0000" stop="20261214083700 +0000">
     <title lang="lv">IFF Men's WFC 2026: Latvia - Finland</title>
     <desc lang="lv">08.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261214083300 +0000" stop="20261214083800 +0000">
+  <programme channel="tj-live" start="20261214083700 +0000" stop="20261214083800 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1057,14 +1058,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261215040000 +0000" stop="20261215060700 +0000">
+  <programme channel="tj-live" start="20261215040000 +0000" stop="20261215061700 +0000">
     <title lang="lv">IFF Men's WFC 2026: Latvia - Finland</title>
     <desc lang="lv">08.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261215060700 +0000" stop="20261215063300 +0000">
+  <programme channel="tj-live" start="20261215061700 +0000" stop="20261215063300 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
