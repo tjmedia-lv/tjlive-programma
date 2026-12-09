@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-09T22:02:28+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-09T23:17:40+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -209,14 +209,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210110000 +0000" stop="20261210131800 +0000">
+  <programme channel="tj-live" start="20261210110000 +0000" stop="20261210132000 +0000">
     <title lang="lv">France: Valmiera Glass VIA - Elan Chalon</title>
     <desc lang="lv">09.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210131800 +0000" stop="20261210140500 +0000">
+  <programme channel="tj-live" start="20261210132000 +0000" stop="20261210140900 +0000">
     <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
     <sub-title lang="lv">8. epizode</sub-title>
     <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
@@ -224,7 +224,7 @@
     <episode-num system="xmltv_ns">.7.</episode-num>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210140500 +0000" stop="20261210142000 +0000">
+  <programme channel="tj-live" start="20261210140900 +0000" stop="20261210142000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -494,21 +494,21 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261212231800 +0000" stop="20261213013300 +0000">
+  <programme channel="tj-live" start="20261212231800 +0000" stop="20261213013800 +0000">
     <title lang="lv">France: Valmiera Glass VIA - Elan Chalon</title>
     <desc lang="lv">09.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261213013300 +0000" stop="20261213034900 +0000">
+  <programme channel="tj-live" start="20261213013800 +0000" stop="20261213035400 +0000">
     <title lang="lv">IFF Men's WFC 2026: Latvia - Finland</title>
     <desc lang="lv">08.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261213034900 +0000" stop="20261213040000 +0000">
+  <programme channel="tj-live" start="20261213035400 +0000" stop="20261213040000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1049,22 +1049,14 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261216212700 +0000" stop="20261216232600 +0000">
+  <programme channel="tj-live" start="20261216212700 +0000" stop="20261216234700 +0000">
     <title lang="lv">France: Valmiera Glass VIA - Elan Chalon</title>
     <desc lang="lv">09.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261216232600 +0000" stop="20261216234200 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261216234200 +0000" stop="20261217014800 +0000">
+  <programme channel="tj-live" start="20261216234700 +0000" stop="20261217015300 +0000">
     <title lang="lv">FIBA Eiropas kauss: Mykonos BC - VEF Rīga</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">15.12.26</desc>
@@ -1072,7 +1064,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261217014800 +0000" stop="20261217015300 +0000">
+  <programme channel="tj-live" start="20261217015300 +0000" stop="20261217015800 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1080,14 +1072,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261217015300 +0000" stop="20261217031300 +0000">
+  <programme channel="tj-live" start="20261217015800 +0000" stop="20261217031700 +0000">
     <title lang="lv">Mediju līga telpu futbolā: FK Process/Alpha Insurance – FK Praulienas Bonaparti</title>
     <sub-title lang="lv">Sezona 2026/2027</sub-title>
     <desc lang="lv">Spēles ieraksts. 11.10.2026, Tukuma sporta halle.</desc>
     <category lang="lv">raidījums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261217031300 +0000" stop="20261217040000 +0000">
+  <programme channel="tj-live" start="20261217031700 +0000" stop="20261217040000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
