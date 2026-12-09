@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-09T20:16:07+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-09T21:02:27+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -521,7 +521,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211145900 +0000" stop="20261211191100 +0000">
+  <programme channel="tj-live" start="20261211145900 +0000" stop="20261211185000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -529,20 +529,12 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261211191100 +0000" stop="20261211210700 +0000">
+  <programme channel="tj-live" start="20261211185000 +0000" stop="20261211211300 +0000">
     <title lang="lv">FIBA Eiropas kauss: VEF Rīga - Csm Csu Raiffeisen Oradea</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">09.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261211210700 +0000" stop="20261211211300 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261211211300 +0000" stop="20261211232600 +0000">
@@ -1128,7 +1120,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261216091400 +0000" stop="20261216112800 +0000">
+  <programme channel="tj-live" start="20261216091400 +0000" stop="20261216113700 +0000">
     <title lang="lv">FIBA Eiropas kauss: VEF Rīga - Csm Csu Raiffeisen Oradea</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">09.12.26</desc>
@@ -1136,7 +1128,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261216112800 +0000" stop="20261216115400 +0000">
+  <programme channel="tj-live" start="20261216113700 +0000" stop="20261216115400 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
