@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-09T04:02:17+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-09T10:15:49+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -349,7 +349,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210164500 +0000" stop="20261210170000 +0000">
+  <programme channel="tj-live" start="20261210164500 +0000" stop="20261210175500 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -357,14 +357,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261210170000 +0000" stop="20261210191000 +0000">
-    <title lang="lv">France: Valmiera Glass VIA - Elan Chalon</title>
-    <desc lang="lv">09.12.26</desc>
+  <programme channel="tj-live" start="20261210175500 +0000" stop="20261210184500 +0000">
+    <title lang="lv">Entuziastu Hokeju Līga (Elites Divīzija: Valmiera - Advocate Athlete</title>
+    <desc lang="lv">Tiešraide.</desc>
     <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
-    <previously-shown />
+    <category lang="lv">Tiešraide</category>
+    <live />
   </programme>
-  <programme channel="tj-live" start="20261210191000 +0000" stop="20261210191500 +0000">
+  <programme channel="tj-live" start="20261210184500 +0000" stop="20261210191500 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
