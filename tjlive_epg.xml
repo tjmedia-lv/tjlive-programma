@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-10T04:01:46+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-10T09:47:54+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -471,7 +471,7 @@
     <episode-num system="xmltv_ns">.7.</episode-num>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261212143500 +0000" stop="20261212191400 +0000">
+  <programme channel="tj-live" start="20261212143500 +0000" stop="20261212170000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -479,14 +479,22 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261212191400 +0000" stop="20261212212100 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ogre - TalTech/Alexela</title>
+  <programme channel="tj-live" start="20261212170000 +0000" stop="20261212194500 +0000">
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Zeļļi - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">09.12.26</desc>
+    <desc lang="lv">Tiešraide.</desc>
     <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
+    <category lang="lv">Tiešraide</category>
     <country>Latvia</country>
     <country>Estonia</country>
+    <live />
+  </programme>
+  <programme channel="tj-live" start="20261212194500 +0000" stop="20261212212100 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261212212100 +0000" stop="20261212231800 +0000">
