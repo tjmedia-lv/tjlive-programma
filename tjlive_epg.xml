@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-10T22:02:13+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-11T03:02:21+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -235,10 +235,12 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261211211300 +0000" stop="20261211232600 +0000">
-    <title lang="lv">France: Valmiera Glass VIA - Elan Chalon</title>
-    <desc lang="lv">09.12.26</desc>
+    <title lang="lv">ELVI Florbola līga: FK Kurši - Ķekava/RB&amp;B</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">27.11.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261211232600 +0000" stop="20261212014200 +0000">
