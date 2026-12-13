@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-13T11:04:35+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-13T11:19:42+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
   <programme channel="tj-live" start="20261212040000 +0000" stop="20261212060700 +0000">
-    <title lang="lv">IFF Men's WFC 2026: Norway - Latvia</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Norvēģija - Latvija</title>
     <desc lang="lv">05.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -37,7 +37,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261212090600 +0000" stop="20261212112700 +0000">
-    <title lang="lv">IFF Men's WFC 2026: Switzerland - Latvia</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Šveice - Latvija</title>
     <desc lang="lv">06.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -94,7 +94,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261212194600 +0000" stop="20261212215900 +0000">
-    <title lang="lv">IFF Men's WFC 2026: Latvia - Czech Republic</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Latvija - Čehija</title>
     <desc lang="lv">11.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -178,7 +178,8 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261213065000 +0000" stop="20261213092500 +0000">
-    <title lang="lv">IFF Men's WFC 5th Place Game 2026: Latvia - Slovakia</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Latvija - Slovākija</title>
+    <sub-title lang="lv">Spēle par 5. vietu</sub-title>
     <desc lang="lv">Tiešraide.</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Tiešraide</category>
@@ -193,7 +194,8 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261213115000 +0000" stop="20261213142500 +0000">
-    <title lang="lv">IFF Men's WFC 2026 Bronze Medal Game: Switzerland - Finland</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Šveice - Somija</title>
+    <sub-title lang="lv">Spēle par bronzu</sub-title>
     <desc lang="lv">Tiešraide.</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Tiešraide</category>
@@ -208,7 +210,8 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261213150500 +0000" stop="20261213174000 +0000">
-    <title lang="lv">IFF Men's WFC 2026 Gold Medal Game: Sweden - Czech Republic</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Zviedrija - Čehija</title>
+    <sub-title lang="lv">Fināls</sub-title>
     <desc lang="lv">Tiešraide.</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Tiešraide</category>
@@ -295,7 +298,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261214061900 +0000" stop="20261214083700 +0000">
-    <title lang="lv">IFF Men's WFC 2026: Latvia - Finland</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Latvija - Somija</title>
     <desc lang="lv">08.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -465,7 +468,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261215040000 +0000" stop="20261215061700 +0000">
-    <title lang="lv">IFF Men's WFC 2026: Latvia - Finland</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Latvija - Somija</title>
     <desc lang="lv">08.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -603,7 +606,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261216040000 +0000" stop="20261216061700 +0000">
-    <title lang="lv">IFF Men's WFC 2026: Latvia - Finland</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Latvija - Somija</title>
     <desc lang="lv">08.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -667,7 +670,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261216155000 +0000" stop="20261216183500 +0000">
-    <title lang="lv">WBBL: TTT Rīga - Siauliai</title>
+    <title lang="lv">Sieviešu Baltijas basketbola līga: TTT Rīga - Siauliai</title>
     <desc lang="lv">Tiešraide.</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Tiešraide</category>
@@ -876,7 +879,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261218040000 +0000" stop="20261218061300 +0000">
-    <title lang="lv">IFF Men's WFC 2026: Latvia - Czech Republic</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Latvija - Čehija</title>
     <desc lang="lv">11.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -1025,7 +1028,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261219040000 +0000" stop="20261219055900 +0000">
-    <title lang="lv">IFF Men's WFC 2026: Latvia - Slovenia</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Latvija - Slovēnija</title>
     <desc lang="lv">12.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -1058,7 +1061,8 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261219092200 +0000" stop="20261219112800 +0000">
-    <title lang="lv">IFF Men's WFC 2026 Gold Medal Game: Sweden - Czech Republic</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Zviedrija - Čehija</title>
+    <sub-title lang="lv">Fināls</sub-title>
     <desc lang="lv">13.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -1134,7 +1138,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261219214400 +0000" stop="20261220000400 +0000">
-    <title lang="lv">WBBL: TTT Rīga - Siauliai</title>
+    <title lang="lv">Sieviešu Baltijas basketbola līga: TTT Rīga - Siauliai</title>
     <desc lang="lv">16.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -1166,7 +1170,8 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261220040000 +0000" stop="20261220061900 +0000">
-    <title lang="lv">IFF Men's WFC 5th Place Game 2026: Latvia - Slovakia</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Latvija - Slovākija</title>
+    <sub-title lang="lv">Spēle par 5. vietu</sub-title>
     <desc lang="lv">13.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -1181,7 +1186,8 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261220062500 +0000" stop="20261220083900 +0000">
-    <title lang="lv">IFF Men's WFC 2026 Gold Medal Game: Sweden - Czech Republic</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Zviedrija - Čehija</title>
+    <sub-title lang="lv">Fināls</sub-title>
     <desc lang="lv">13.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -1196,7 +1202,8 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261220084900 +0000" stop="20261220111200 +0000">
-    <title lang="lv">IFF Men's WFC 2026 Bronze Medal Game: Switzerland - Finland</title>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Šveice - Somija</title>
+    <sub-title lang="lv">Spēle par bronzu</sub-title>
     <desc lang="lv">13.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
