@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-14T10:05:57+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-14T14:20:57+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -229,7 +229,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261214180000 +0000" stop="20261214203500 +0000">
-    <title lang="lv">Vīriešu 1. līga: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
+    <title lang="lv">Vīriešu 1. līga florbolā: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
     <desc lang="lv">Tiešraide.</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Tiešraide</category>
@@ -399,7 +399,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261215170000 +0000" stop="20261215192000 +0000">
-    <title lang="lv">Vīriešu 1. līga: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
+    <title lang="lv">Vīriešu 1. līga florbolā: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
     <desc lang="lv">14.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -499,7 +499,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261216115400 +0000" stop="20261216141300 +0000">
-    <title lang="lv">Vīriešu 1. līga: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
+    <title lang="lv">Vīriešu 1. līga florbolā: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
     <desc lang="lv">14.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -514,7 +514,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261216155000 +0000" stop="20261216183500 +0000">
-    <title lang="lv">Sieviešu Baltijas basketbola līga: TTT Rīga - Siauliai</title>
+    <title lang="lv">Sieviešu Baltijas basketbola līga: TTT Rīga - Šiauliai</title>
     <desc lang="lv">Tiešraide.</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Tiešraide</category>
@@ -594,7 +594,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261217063900 +0000" stop="20261217084600 +0000">
-    <title lang="lv">Vīriešu 1. līga: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
+    <title lang="lv">Vīriešu 1. līga florbolā: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
     <desc lang="lv">14.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -609,7 +609,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261217090600 +0000" stop="20261217112300 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitate - Rīgas Ekselences Juniori</title>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - Rīgas Ekselences Juniori</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">15.12.26</desc>
     <category lang="lv">sports</category>
@@ -659,7 +659,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261217170000 +0000" stop="20261217192300 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepaja - BK Ventspils</title>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">16.12.26</desc>
     <category lang="lv">sports</category>
@@ -756,7 +756,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261218093200 +0000" stop="20261218113800 +0000">
-    <title lang="lv">Vīriešu 1. līga: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
+    <title lang="lv">Vīriešu 1. līga florbolā: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
     <desc lang="lv">14.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -771,7 +771,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261218120300 +0000" stop="20261218142000 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepaja - BK Ventspils</title>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">16.12.26</desc>
     <category lang="lv">sports</category>
@@ -822,7 +822,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261218203600 +0000" stop="20261218225600 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitate - Rīgas Ekselences Juniori</title>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - Rīgas Ekselences Juniori</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">15.12.26</desc>
     <category lang="lv">sports</category>
@@ -913,7 +913,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261219115100 +0000" stop="20261219140800 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepaja - BK Ventspils</title>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">16.12.26</desc>
     <category lang="lv">sports</category>
@@ -974,14 +974,14 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261219214400 +0000" stop="20261220000400 +0000">
-    <title lang="lv">Sieviešu Baltijas basketbola līga: TTT Rīga - Siauliai</title>
+    <title lang="lv">Sieviešu Baltijas basketbola līga: TTT Rīga - Šiauliai</title>
     <desc lang="lv">16.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261220000400 +0000" stop="20261220022600 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitate - Rīgas Ekselences Juniori</title>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - Rīgas Ekselences Juniori</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">15.12.26</desc>
     <category lang="lv">sports</category>
@@ -1106,7 +1106,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261220214800 +0000" stop="20261221000400 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepaja - BK Ventspils</title>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">16.12.26</desc>
     <category lang="lv">sports</category>
@@ -1155,7 +1155,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261221040000 +0000" stop="20261221061900 +0000">
-    <title lang="lv">Vīriešu 1. līga: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
+    <title lang="lv">Vīriešu 1. līga florbolā: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
     <desc lang="lv">14.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -1170,7 +1170,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261221062900 +0000" stop="20261221084500 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitate - Rīgas Ekselences Juniori</title>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - Rīgas Ekselences Juniori</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">15.12.26</desc>
     <category lang="lv">sports</category>
@@ -1266,7 +1266,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261221214400 +0000" stop="20261221235200 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepaja - BK Ventspils</title>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - BK Ventspils</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">16.12.26</desc>
     <category lang="lv">sports</category>
