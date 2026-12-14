@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-14T14:36:31+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-14T20:36:24+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -536,12 +536,21 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261216212700 +0000" stop="20261216234700 +0000">
-    <title lang="lv">FIBA Eiropas kauss: Valmiera Glass VIA - Elan Chalon</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">09.12.26</desc>
+  <programme channel="tj-live" start="20261216212700 +0000" stop="20261216221300 +0000">
+    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
+    <sub-title lang="lv">9. epizode</sub-title>
+    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
+    <category lang="lv">podkāsts</category>
+    <episode-num system="xmltv_ns">.8.</episode-num>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261216221300 +0000" stop="20261216234700 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261216234700 +0000" stop="20261217015300 +0000">
@@ -684,15 +693,16 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261217214800 +0000" stop="20261218000700 +0000">
-    <title lang="lv">FIBA Eiropas kauss: Valmiera Glass VIA - Elan Chalon</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">09.12.26</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
+  <programme channel="tj-live" start="20261217214800 +0000" stop="20261217223400 +0000">
+    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
+    <sub-title lang="lv">9. epizode</sub-title>
+    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
+    <category lang="lv">podkāsts</category>
+    <episode-num system="xmltv_ns">.8.</episode-num>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261218000700 +0000" stop="20261218001000 +0000">
+  <programme channel="tj-live" start="20261217223400 +0000" stop="20261217224500 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -700,7 +710,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261218001000 +0000" stop="20261218021800 +0000">
+  <programme channel="tj-live" start="20261217224500 +0000" stop="20261218005200 +0000">
     <title lang="lv">FIBA Eiropas kauss: Mykonos BC - VEF Rīga</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">15.12.26</desc>
@@ -708,13 +718,13 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261218021800 +0000" stop="20261218034000 +0000">
+  <programme channel="tj-live" start="20261218005200 +0000" stop="20261218021500 +0000">
     <title lang="lv">Paulas Mihailovas solo koncerts</title>
     <desc lang="lv">Paulas Mihailovas solo koncerts Tumē (10.01.2026).</desc>
     <category lang="lv">raidījums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261218034000 +0000" stop="20261218040000 +0000">
+  <programme channel="tj-live" start="20261218021500 +0000" stop="20261218040000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
