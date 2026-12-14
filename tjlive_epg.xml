@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-14T08:35:55+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-14T10:05:57+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -1071,7 +1071,7 @@
     <country>Latvia</country>
     <live />
   </programme>
-  <programme channel="tj-live" start="20261220161500 +0000" stop="20261220170500 +0000">
+  <programme channel="tj-live" start="20261220161500 +0000" stop="20261220190500 +0000">
     <title lang="lv">Entuziastu hokeja līga: Hokeja Pasaule - Valmiera</title>
     <sub-title lang="lv">Elites divīzija</sub-title>
     <desc lang="lv">Tiešraide.</desc>
@@ -1079,25 +1079,7 @@
     <category lang="lv">Tiešraide</category>
     <live />
   </programme>
-  <programme channel="tj-live" start="20261220170500 +0000" stop="20261220170600 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261220170600 +0000" stop="20261220192100 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ventspils - Valmiera Glass VIA</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">19.12.26</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
-    <country>Latvia</country>
-    <country>Estonia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261220192100 +0000" stop="20261220192100 +0000">
+  <programme channel="tj-live" start="20261220190500 +0000" stop="20261220192100 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
