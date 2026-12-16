@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-16T20:51:51+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-16T21:07:51+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -347,7 +347,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261217142000 +0000" stop="20261217164300 +0000">
+  <programme channel="tj-live" start="20261217142000 +0000" stop="20261217163200 +0000">
     <title lang="lv">FIBA Eiropas kauss: Biotekno Korfez Basket - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">16.12.26</desc>
@@ -355,7 +355,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261217164300 +0000" stop="20261217170000 +0000">
+  <programme channel="tj-live" start="20261217163200 +0000" stop="20261217170000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -381,7 +381,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261217192300 +0000" stop="20261217214300 +0000">
+  <programme channel="tj-live" start="20261217192300 +0000" stop="20261217213500 +0000">
     <title lang="lv">FIBA Eiropas kauss: Biotekno Korfez Basket - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">16.12.26</desc>
@@ -389,7 +389,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261217214300 +0000" stop="20261217214800 +0000">
+  <programme channel="tj-live" start="20261217213500 +0000" stop="20261217214800 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -474,17 +474,15 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261218090400 +0000" stop="20261218111900 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Zeļļi - BK Ventspils</title>
+  <programme channel="tj-live" start="20261218090400 +0000" stop="20261218111500 +0000">
+    <title lang="lv">FIBA Eiropas kauss: Biotekno Korfez Basket - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">12.12.26</desc>
+    <desc lang="lv">16.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
-    <country>Latvia</country>
-    <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261218111900 +0000" stop="20261218114500 +0000">
+  <programme channel="tj-live" start="20261218111500 +0000" stop="20261218114500 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
