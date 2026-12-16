@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-16T09:06:27+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-16T10:06:29+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -851,7 +851,7 @@
     <country>Latvia</country>
     <live />
   </programme>
-  <programme channel="tj-live" start="20261220161500 +0000" stop="20261220190500 +0000">
+  <programme channel="tj-live" start="20261220161500 +0000" stop="20261220182000 +0000">
     <title lang="lv">Entuziastu hokeja līga: Hokeja Pasaule - Valmiera</title>
     <sub-title lang="lv">Elites divīzija</sub-title>
     <desc lang="lv">Tiešraide.</desc>
@@ -859,7 +859,7 @@
     <category lang="lv">Tiešraide</category>
     <live />
   </programme>
-  <programme channel="tj-live" start="20261220190500 +0000" stop="20261220190600 +0000">
+  <programme channel="tj-live" start="20261220182000 +0000" stop="20261220190600 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
