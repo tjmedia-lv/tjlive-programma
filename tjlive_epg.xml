@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-17T03:08:03+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-17T04:08:05+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -1263,6 +1263,152 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261224031900 +0000" stop="20261224040000 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224040000 +0000" stop="20261224061100 +0000">
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - TalTech/Alexela</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">22.12.26</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <country>Estonia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224061100 +0000" stop="20261224062700 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224062700 +0000" stop="20261224084100 +0000">
+    <title lang="lv">ELVI Florbola līga: Rubene - FBK Sāc</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">18.12.26</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224084100 +0000" stop="20261224085200 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224085200 +0000" stop="20261224105700 +0000">
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ventspils - Valmiera Glass VIA</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">19.12.26</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <country>Estonia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224105700 +0000" stop="20261224111800 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224111800 +0000" stop="20261224134600 +0000">
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - BK Ogre</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">22.12.26</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <country>Estonia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224134600 +0000" stop="20261224135600 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224135600 +0000" stop="20261224162600 +0000">
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ogre - Rīgas Zeļļi</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">18.12.26</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <country>Estonia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224162600 +0000" stop="20261224170000 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224170000 +0000" stop="20261224191100 +0000">
+    <title lang="lv">FIBA Eiropas kauss: Manchester Basketball - Valmiera Glass VIA</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">23.12.26</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Atkārtojums</category>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224191100 +0000" stop="20261224191500 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224191500 +0000" stop="20261224212900 +0000">
+    <title lang="lv">FIBA Eiropas kauss: VEF Rīga - Fribourg Olympic Basket</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">23.12.26</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Atkārtojums</category>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224212900 +0000" stop="20261224235400 +0000">
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Ekselences Juniori - BC Pärnu</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">20.12.26</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <country>Estonia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224235400 +0000" stop="20261225021400 +0000">
+    <title lang="lv">Entuziastu hokeja līga: Hokeja Pasaule - Valmiera</title>
+    <sub-title lang="lv">Elites divīzija</sub-title>
+    <desc lang="lv">20.12.26</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Atkārtojums</category>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261225021400 +0000" stop="20261225033300 +0000">
+    <title lang="lv">Mediju līga telpu futbolā: FK Process/Alpha Insurance – FK Praulienas Bonaparti</title>
+    <sub-title lang="lv">Sezona 2026/2027</sub-title>
+    <desc lang="lv">Spēles ieraksts. 11.10.2026, Tukuma sporta halle.</desc>
+    <category lang="lv">raidījums</category>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261225033300 +0000" stop="20261225040000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
