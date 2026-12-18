@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-18T20:10:02+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-18T21:55:08+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -580,7 +580,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261220212100 +0000" stop="20261220232700 +0000">
+  <programme channel="tj-live" start="20261220212100 +0000" stop="20261220234300 +0000">
     <title lang="lv">ELVI Florbola līga: Rubene - FBK Sāc</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">18.12.26</desc>
@@ -589,7 +589,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261220232700 +0000" stop="20261220234700 +0000">
+  <programme channel="tj-live" start="20261220234300 +0000" stop="20261220234700 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -774,7 +774,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261222000900 +0000" stop="20261222022300 +0000">
+  <programme channel="tj-live" start="20261222000900 +0000" stop="20261222023100 +0000">
     <title lang="lv">ELVI Florbola līga: Rubene - FBK Sāc</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">18.12.26</desc>
@@ -783,7 +783,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261222022300 +0000" stop="20261222023300 +0000">
+  <programme channel="tj-live" start="20261222023100 +0000" stop="20261222023300 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1126,7 +1126,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261224062700 +0000" stop="20261224084100 +0000">
+  <programme channel="tj-live" start="20261224062700 +0000" stop="20261224084900 +0000">
     <title lang="lv">ELVI Florbola līga: Rubene - FBK Sāc</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">18.12.26</desc>
@@ -1135,7 +1135,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261224084100 +0000" stop="20261224085200 +0000">
+  <programme channel="tj-live" start="20261224084900 +0000" stop="20261224085200 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1254,7 +1254,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261225040000 +0000" stop="20261225061300 +0000">
+  <programme channel="tj-live" start="20261225040000 +0000" stop="20261225062100 +0000">
     <title lang="lv">ELVI Florbola līga: Rubene - FBK Sāc</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">18.12.26</desc>
@@ -1263,7 +1263,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261225061300 +0000" stop="20261225063300 +0000">
+  <programme channel="tj-live" start="20261225062100 +0000" stop="20261225063300 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
