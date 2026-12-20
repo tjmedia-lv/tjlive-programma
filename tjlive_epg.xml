@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-20T20:56:04+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-20T21:10:04+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -334,7 +334,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261221063500 +0000" stop="20261221085500 +0000">
+  <programme channel="tj-live" start="20261221063500 +0000" stop="20261221085600 +0000">
     <title lang="lv">ELVI Florbola līga: Rubene - Masters Ulbroka/LU</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">20.12.26</desc>
@@ -343,7 +343,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261221085500 +0000" stop="20261221090100 +0000">
+  <programme channel="tj-live" start="20261221085600 +0000" stop="20261221090100 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -351,14 +351,14 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261221090100 +0000" stop="20261221112900 +0000">
+  <programme channel="tj-live" start="20261221090100 +0000" stop="20261221113000 +0000">
     <title lang="lv">Vīriešu 1. līga florbolā: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
     <desc lang="lv">14.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261221112900 +0000" stop="20261221114900 +0000">
+  <programme channel="tj-live" start="20261221113000 +0000" stop="20261221114900 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -366,7 +366,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261221114900 +0000" stop="20261221135400 +0000">
+  <programme channel="tj-live" start="20261221114900 +0000" stop="20261221135500 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ventspils - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">19.12.26</desc>
@@ -376,7 +376,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261221135400 +0000" stop="20261221142500 +0000">
+  <programme channel="tj-live" start="20261221135500 +0000" stop="20261221142500 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -384,7 +384,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261221142500 +0000" stop="20261221164500 +0000">
+  <programme channel="tj-live" start="20261221142500 +0000" stop="20261221164600 +0000">
     <title lang="lv">ELVI Florbola līga: Rubene - Masters Ulbroka/LU</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">20.12.26</desc>
@@ -393,7 +393,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261221164500 +0000" stop="20261221170000 +0000">
+  <programme channel="tj-live" start="20261221164600 +0000" stop="20261221170000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
