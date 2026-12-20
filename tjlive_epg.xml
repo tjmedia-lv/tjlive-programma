@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-20T07:26:00+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-20T17:25:52+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -419,9 +419,9 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261221191500 +0000" stop="20261221212100 +0000">
-    <title lang="lv">Entuziastu hokeja līga: Hokeja Pasaule - Valmiera</title>
-    <sub-title lang="lv">Elites divīzija</sub-title>
-    <desc lang="lv">20.12.26</desc>
+    <title lang="lv">FIBA Eiropas kauss: Mykonos BC - VEF Rīga</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">15.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
@@ -604,11 +604,13 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261222220700 +0000" stop="20261223002200 +0000">
-    <title lang="lv">Entuziastu hokeja līga: Hokeja Pasaule - Valmiera</title>
-    <sub-title lang="lv">Elites divīzija</sub-title>
-    <desc lang="lv">20.12.26</desc>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - BK Ventspils</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">16.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <country>Estonia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261223002200 +0000" stop="20261223003800 +0000">
@@ -722,9 +724,9 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261223141300 +0000" stop="20261223163200 +0000">
-    <title lang="lv">Entuziastu hokeja līga: Hokeja Pasaule - Valmiera</title>
-    <sub-title lang="lv">Elites divīzija</sub-title>
-    <desc lang="lv">20.12.26</desc>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Latvija - Slovākija</title>
+    <sub-title lang="lv">Spēle par 5. vietu</sub-title>
+    <desc lang="lv">13.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
@@ -939,9 +941,9 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261224235400 +0000" stop="20261225021400 +0000">
-    <title lang="lv">Entuziastu hokeja līga: Hokeja Pasaule - Valmiera</title>
-    <sub-title lang="lv">Elites divīzija</sub-title>
-    <desc lang="lv">20.12.26</desc>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Latvija - Slovākija</title>
+    <sub-title lang="lv">Spēle par 5. vietu</sub-title>
+    <desc lang="lv">13.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
@@ -1076,9 +1078,9 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261226001200 +0000" stop="20261226023100 +0000">
-    <title lang="lv">Entuziastu hokeja līga: Hokeja Pasaule - Valmiera</title>
-    <sub-title lang="lv">Elites divīzija</sub-title>
-    <desc lang="lv">20.12.26</desc>
+    <title lang="lv">Pasaules čempionāts florbolā 2026: Latvija - Slovākija</title>
+    <sub-title lang="lv">Spēle par 5. vietu</sub-title>
+    <desc lang="lv">13.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
@@ -1205,9 +1207,8 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261227001900 +0000" stop="20261227024800 +0000">
-    <title lang="lv">Entuziastu hokeja līga: Hokeja Pasaule - Valmiera</title>
-    <sub-title lang="lv">Elites divīzija</sub-title>
-    <desc lang="lv">20.12.26</desc>
+    <title lang="lv">Vīriešu 1. līga florbolā: SK Slampe/Zevid - FK Talsi/Tnss/TX Koks</title>
+    <desc lang="lv">14.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
@@ -1265,11 +1266,13 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261227090200 +0000" stop="20261227111800 +0000">
-    <title lang="lv">Entuziastu hokeja līga: Hokeja Pasaule - Valmiera</title>
-    <sub-title lang="lv">Elites divīzija</sub-title>
-    <desc lang="lv">20.12.26</desc>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - BK Ventspils</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">16.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <country>Estonia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261227111800 +0000" stop="20261227113300 +0000">
