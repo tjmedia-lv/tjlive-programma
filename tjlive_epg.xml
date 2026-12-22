@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-22T09:56:33+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-22T20:42:00+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -412,7 +412,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261223170000 +0000" stop="20261223192100 +0000">
+  <programme channel="tj-live" start="20261223170000 +0000" stop="20261223191700 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - TalTech/Alexela</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">22.12.26</desc>
@@ -420,6 +420,14 @@
     <category lang="lv">Atkārtojums</category>
     <country>Latvia</country>
     <country>Estonia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261223191700 +0000" stop="20261223192100 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261223192100 +0000" stop="20261223204600 +0000">
@@ -591,7 +599,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261224192100 +0000" stop="20261224204600 +0000">
+  <programme channel="tj-live" start="20261224192100 +0000" stop="20261224204500 +0000">
     <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
     <sub-title lang="lv">10. epizode</sub-title>
     <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
@@ -600,7 +608,15 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261224204600 +0000" stop="20261224225100 +0000">
+  <programme channel="tj-live" start="20261224204500 +0000" stop="20261224204600 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261224204600 +0000" stop="20261224230300 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - TalTech/Alexela</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">22.12.26</desc>
@@ -610,7 +626,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261224225100 +0000" stop="20261224231600 +0000">
+  <programme channel="tj-live" start="20261224230300 +0000" stop="20261224231600 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -915,7 +931,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261226201700 +0000" stop="20261226214200 +0000">
+  <programme channel="tj-live" start="20261226201700 +0000" stop="20261226214100 +0000">
     <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
     <sub-title lang="lv">10. epizode</sub-title>
     <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
@@ -924,7 +940,15 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261226214200 +0000" stop="20261226234700 +0000">
+  <programme channel="tj-live" start="20261226214100 +0000" stop="20261226214200 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261226214200 +0000" stop="20261226235900 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - TalTech/Alexela</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">22.12.26</desc>
@@ -934,7 +958,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261226234700 +0000" stop="20261227001200 +0000">
+  <programme channel="tj-live" start="20261226235900 +0000" stop="20261227001200 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -975,7 +999,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261227040000 +0000" stop="20261227055900 +0000">
+  <programme channel="tj-live" start="20261227040000 +0000" stop="20261227061700 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - TalTech/Alexela</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">22.12.26</desc>
@@ -985,7 +1009,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261227055900 +0000" stop="20261227063000 +0000">
+  <programme channel="tj-live" start="20261227061700 +0000" stop="20261227063000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1151,7 +1175,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261228063100 +0000" stop="20261228085600 +0000">
+  <programme channel="tj-live" start="20261228063100 +0000" stop="20261228084700 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - TalTech/Alexela</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">22.12.26</desc>
@@ -1161,7 +1185,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261228085600 +0000" stop="20261228091100 +0000">
+  <programme channel="tj-live" start="20261228084700 +0000" stop="20261228091100 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1330,7 +1354,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261229091200 +0000" stop="20261229113700 +0000">
+  <programme channel="tj-live" start="20261229091200 +0000" stop="20261229112800 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - TalTech/Alexela</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">22.12.26</desc>
@@ -1340,7 +1364,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261229113700 +0000" stop="20261229115700 +0000">
+  <programme channel="tj-live" start="20261229112800 +0000" stop="20261229115700 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
