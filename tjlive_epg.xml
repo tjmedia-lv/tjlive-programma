@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-22T07:56:14+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-22T09:26:18+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -438,11 +438,10 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261223192100 +0000" stop="20261223204600 +0000">
-    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
-    <sub-title lang="lv">10. epizode</sub-title>
-    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.9.</episode-num>
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
     <country>Latvia</country>
     <previously-shown />
   </programme>
@@ -559,24 +558,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261224120600 +0000" stop="20261224123200 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261224123200 +0000" stop="20261224135600 +0000">
-    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
-    <sub-title lang="lv">10. epizode</sub-title>
-    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.9.</episode-num>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261224135600 +0000" stop="20261224142000 +0000">
+  <programme channel="tj-live" start="20261224120600 +0000" stop="20261224142000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -609,11 +591,10 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261224192100 +0000" stop="20261224204600 +0000">
-    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
-    <sub-title lang="lv">10. epizode</sub-title>
-    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.9.</episode-num>
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
     <country>Latvia</country>
     <previously-shown />
   </programme>
@@ -714,11 +695,10 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261225105400 +0000" stop="20261225121900 +0000">
-    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
-    <sub-title lang="lv">10. epizode</sub-title>
-    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.9.</episode-num>
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
     <country>Latvia</country>
     <previously-shown />
   </programme>
@@ -756,7 +736,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261225170000 +0000" stop="20261225190000 +0000">
+  <programme channel="tj-live" start="20261225170000 +0000" stop="20261225185900 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Ekselences Juniori - BC Pärnu</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">20.12.26</desc>
@@ -766,12 +746,11 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261225190000 +0000" stop="20261225202400 +0000">
-    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
-    <sub-title lang="lv">10. epizode</sub-title>
-    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.9.</episode-num>
+  <programme channel="tj-live" start="20261225185900 +0000" stop="20261225202400 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
     <country>Latvia</country>
     <previously-shown />
   </programme>
@@ -854,20 +833,11 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261226082000 +0000" stop="20261226083600 +0000">
+  <programme channel="tj-live" start="20261226082000 +0000" stop="20261226100100 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226083600 +0000" stop="20261226100100 +0000">
-    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
-    <sub-title lang="lv">10. epizode</sub-title>
-    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.9.</episode-num>
     <country>Latvia</country>
     <previously-shown />
   </programme>
@@ -924,20 +894,11 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261226200700 +0000" stop="20261226201700 +0000">
+  <programme channel="tj-live" start="20261226200700 +0000" stop="20261226214200 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226201700 +0000" stop="20261226214200 +0000">
-    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
-    <sub-title lang="lv">10. epizode</sub-title>
-    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.9.</episode-num>
     <country>Latvia</country>
     <previously-shown />
   </programme>
@@ -1044,16 +1005,15 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261227114800 +0000" stop="20261227131200 +0000">
-    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
-    <sub-title lang="lv">10. epizode</sub-title>
-    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.9.</episode-num>
-    <country>Latvia</country>
+  <programme channel="tj-live" start="20261227114800 +0000" stop="20261227135500 +0000">
+    <title lang="lv">FIBA Eiropas kauss: Mykonos BC - VEF Rīga</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">15.12.26</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261227131200 +0000" stop="20261227140000 +0000">
+  <programme channel="tj-live" start="20261227135500 +0000" stop="20261227140000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1090,11 +1050,10 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261227192100 +0000" stop="20261227204600 +0000">
-    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
-    <sub-title lang="lv">10. epizode</sub-title>
-    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.9.</episode-num>
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
     <country>Latvia</country>
     <previously-shown />
   </programme>
