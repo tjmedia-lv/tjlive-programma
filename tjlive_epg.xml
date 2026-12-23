@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-23T22:12:20+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-23T22:28:25+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -458,7 +458,15 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261225202400 +0000" stop="20261225224400 +0000">
+  <programme channel="tj-live" start="20261225202400 +0000" stop="20261225202400 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261225202400 +0000" stop="20261225222000 +0000">
     <title lang="lv">FIBA Eiropas kauss: Manchester Basketball - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">23.12.26</desc>
@@ -466,7 +474,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261225224400 +0000" stop="20261225225400 +0000">
+  <programme channel="tj-live" start="20261225222000 +0000" stop="20261225225400 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -659,7 +667,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261227001200 +0000" stop="20261227023200 +0000">
+  <programme channel="tj-live" start="20261227001200 +0000" stop="20261227020800 +0000">
     <title lang="lv">FIBA Eiropas kauss: Manchester Basketball - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">23.12.26</desc>
@@ -667,7 +675,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261227023200 +0000" stop="20261227024300 +0000">
+  <programme channel="tj-live" start="20261227020800 +0000" stop="20261227024300 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -816,7 +824,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261227225500 +0000" stop="20261228011500 +0000">
+  <programme channel="tj-live" start="20261227225500 +0000" stop="20261228005100 +0000">
     <title lang="lv">FIBA Eiropas kauss: Manchester Basketball - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">23.12.26</desc>
@@ -824,7 +832,15 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261228011500 +0000" stop="20261228012500 +0000">
+  <programme channel="tj-live" start="20261228005100 +0000" stop="20261228012400 +0000">
+    <title lang="lv">Projekts "Ceļš uz veselību"</title>
+    <sub-title lang="lv">Jūnijs</sub-title>
+    <desc lang="lv">Mārtiņš (26 gadi) piecu speciālistu vadībā dodas godīgā un emocionālā ceļojumā uz veselīgāku dzīvi un drošu svara samazināšanu.</desc>
+    <category lang="lv">raidījums</category>
+    <episode-num system="xmltv_ns">.5.</episode-num>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261228012400 +0000" stop="20261228012500 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -920,7 +936,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261228141900 +0000" stop="20261228163200 +0000">
+  <programme channel="tj-live" start="20261228141900 +0000" stop="20261228161500 +0000">
     <title lang="lv">FIBA Eiropas kauss: Manchester Basketball - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">23.12.26</desc>
@@ -928,7 +944,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261228163200 +0000" stop="20261228170000 +0000">
+  <programme channel="tj-live" start="20261228161500 +0000" stop="20261228170000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -982,7 +998,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261229001700 +0000" stop="20261229022300 +0000">
+  <programme channel="tj-live" start="20261229001700 +0000" stop="20261229021300 +0000">
     <title lang="lv">FIBA Eiropas kauss: Manchester Basketball - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">23.12.26</desc>
@@ -990,7 +1006,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261229022300 +0000" stop="20261229022900 +0000">
+  <programme channel="tj-live" start="20261229021300 +0000" stop="20261229022900 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1109,7 +1125,7 @@
     <country>Latvia</country>
     <live />
   </programme>
-  <programme channel="tj-live" start="20261229200600 +0000" stop="20261229221900 +0000">
+  <programme channel="tj-live" start="20261229200600 +0000" stop="20261229220200 +0000">
     <title lang="lv">FIBA Eiropas kauss: Manchester Basketball - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">23.12.26</desc>
@@ -1117,7 +1133,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261229221900 +0000" stop="20261229223400 +0000">
+  <programme channel="tj-live" start="20261229220200 +0000" stop="20261229223400 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1177,7 +1193,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261230040000 +0000" stop="20261230061100 +0000">
+  <programme channel="tj-live" start="20261230040000 +0000" stop="20261230055600 +0000">
     <title lang="lv">FIBA Eiropas kauss: Manchester Basketball - Valmiera Glass VIA</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">23.12.26</desc>
@@ -1185,7 +1201,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261230061100 +0000" stop="20261230062700 +0000">
+  <programme channel="tj-live" start="20261230055600 +0000" stop="20261230062700 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
