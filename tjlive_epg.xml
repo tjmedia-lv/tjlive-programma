@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-23T19:42:15+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-23T19:58:15+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -414,7 +414,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261224142000 +0000" stop="20261224162600 +0000">
+  <programme channel="tj-live" start="20261224142000 +0000" stop="20261224162700 +0000">
     <title lang="lv">FIBA Eiropas kauss: VEF Rīga - Fribourg Olympic Basket</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
     <desc lang="lv">23.12.26</desc>
@@ -422,7 +422,7 @@
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261224162600 +0000" stop="20261224170000 +0000">
+  <programme channel="tj-live" start="20261224162700 +0000" stop="20261224170000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -522,12 +522,19 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261225040000 +0000" stop="20261225062200 +0000">
-    <title lang="lv">ELVI Florbola līga: Rubene - FBK Sāc</title>
+  <programme channel="tj-live" start="20261225040000 +0000" stop="20261225060600 +0000">
+    <title lang="lv">FIBA Eiropas kauss: VEF Rīga - Fribourg Olympic Basket</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">18.12.26</desc>
+    <desc lang="lv">23.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20261225060600 +0000" stop="20261225062200 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
     <country>Latvia</country>
     <previously-shown />
   </programme>
