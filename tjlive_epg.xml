@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-26T16:14:12+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-26T16:30:14+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -620,10 +620,11 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261228170000 +0000" stop="20261228190600 +0000">
-    <title lang="lv">restream: BK Bauska - VEF Rīga</title>
+    <title lang="lv">Latvijas Basketbola Užavas kauss 1/8 fināls: BK Bauska - VEF Rīga</title>
     <desc lang="lv">27.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261228190600 +0000" stop="20261228191500 +0000">
@@ -669,10 +670,11 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261228235900 +0000" stop="20261229021500 +0000">
-    <title lang="lv">restream: BK Bauska - VEF Rīga</title>
+    <title lang="lv">Latvijas Basketbola Užavas kauss 1/8 fināls: BK Bauska - VEF Rīga</title>
     <desc lang="lv">27.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261229021500 +0000" stop="20261229022600 +0000">
