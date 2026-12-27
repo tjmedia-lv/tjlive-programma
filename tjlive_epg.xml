@@ -1,182 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-27T17:30:27+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-27T22:15:49+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
-  <programme channel="tj-live" start="20261226040000 +0000" stop="20261226055900 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Ekselences Juniori - BC Pärnu</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">20.12.26</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
-    <country>Latvia</country>
-    <country>Estonia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226055900 +0000" stop="20261226061400 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226061400 +0000" stop="20261226082000 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Ventspils - Valmiera Glass VIA</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">19.12.26</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
-    <country>Latvia</country>
-    <country>Estonia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226082000 +0000" stop="20261226083600 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226083600 +0000" stop="20261226100100 +0000">
-    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
-    <sub-title lang="lv">10. epizode</sub-title>
-    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.9.</episode-num>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226100100 +0000" stop="20261226122100 +0000">
-    <title lang="lv">ELVI Florbola līga: Rubene - Masters Ulbroka/LU</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">20.12.26</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226122100 +0000" stop="20261226123700 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226123700 +0000" stop="20261226143700 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Ekselences Juniori - BC Pärnu</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">20.12.26</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
-    <country>Latvia</country>
-    <country>Estonia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226143700 +0000" stop="20261226150000 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226150000 +0000" stop="20261226174600 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Zeļļi - Tartu Ülikool Maks &amp; Moorits</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">Tiešraide.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Tiešraide</category>
-    <country>Latvia</country>
-    <country>Estonia</country>
-    <live />
-  </programme>
-  <programme channel="tj-live" start="20261226174600 +0000" stop="20261226195300 +0000">
-    <title lang="lv">FIBA Eiropas kauss: VEF Rīga - Fribourg Olympic Basket</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">23.12.26</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226195300 +0000" stop="20261226201700 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226201700 +0000" stop="20261226214100 +0000">
-    <title lang="lv">Uzvaras formula ar Arvi Kudiņu</title>
-    <sub-title lang="lv">10. epizode</sub-title>
-    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.9.</episode-num>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226214100 +0000" stop="20261226214200 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226214200 +0000" stop="20261226235900 +0000">
-    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - TalTech/Alexela</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">22.12.26</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
-    <country>Latvia</country>
-    <country>Estonia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261226235900 +0000" stop="20261227001200 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261227001200 +0000" stop="20261227020800 +0000">
-    <title lang="lv">FIBA Eiropas kauss: Manchester Basketball - Valmiera Glass VIA</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">23.12.26</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261227020800 +0000" stop="20261227024300 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261227024300 +0000" stop="20261227034300 +0000">
-    <title lang="lv">TJ MEDIA Sporta sarunas</title>
-    <sub-title lang="lv">Nauris Miezis</sub-title>
-    <desc lang="lv">Sarunas ar sportistiem un sporta cilvēkiem.</desc>
-    <category lang="lv">podkāsts</category>
-    <episode-num system="xmltv_ns">.2.</episode-num>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20261227034300 +0000" stop="20261227040000 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
   <programme channel="tj-live" start="20261227040000 +0000" stop="20261227061700 +0000">
     <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - TalTech/Alexela</title>
     <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
@@ -422,7 +248,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20261228153000 +0000" stop="20261228181500 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: Uzvaras Formula 11.Epizode</title>
+    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11.Epizode</title>
     <desc lang="lv">Tiešraide.</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Tiešraide</category>
@@ -1078,7 +904,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270101170000 +0000" stop="20270101190700 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: Uzvaras Formula 11.Epizode</title>
+    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11.Epizode</title>
     <desc lang="lv">28.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -1117,7 +943,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270102000100 +0000" stop="20270102021800 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: Uzvaras Formula 11.Epizode</title>
+    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11.Epizode</title>
     <desc lang="lv">28.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -1162,7 +988,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270102062700 +0000" stop="20270102084400 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: Uzvaras Formula 11.Epizode</title>
+    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11.Epizode</title>
     <desc lang="lv">28.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -1239,7 +1065,7 @@
     <live />
   </programme>
   <programme channel="tj-live" start="20270102193600 +0000" stop="20270102214200 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: Uzvaras Formula 11.Epizode</title>
+    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11.Epizode</title>
     <desc lang="lv">28.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
@@ -1317,7 +1143,7 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270103085400 +0000" stop="20270103110500 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: Uzvaras Formula 11.Epizode</title>
+    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11.Epizode</title>
     <desc lang="lv">28.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
