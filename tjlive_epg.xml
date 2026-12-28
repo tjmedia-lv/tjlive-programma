@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-28T21:01:39+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-28T21:15:56+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -423,15 +423,15 @@
     <country>Latvia</country>
     <live />
   </programme>
-  <programme channel="tj-live" start="20261229200600 +0000" stop="20261229220200 +0000">
-    <title lang="lv">FIBA Eiropas kauss: Manchester Basketball - Valmiera Glass VIA</title>
-    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
-    <desc lang="lv">23.12.26</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Atkārtojums</category>
+  <programme channel="tj-live" start="20261229200600 +0000" stop="20261229220600 +0000">
+    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11. epizode</title>
+    <desc lang="lv">Arvja Kudiņa nedēļas sporta apskats.</desc>
+    <category lang="lv">podkāsts</category>
+    <episode-num system="xmltv_ns">.10.</episode-num>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261229220200 +0000" stop="20261229223400 +0000">
+  <programme channel="tj-live" start="20261229220600 +0000" stop="20261229223400 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
