@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-28T11:16:30+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-28T12:00:09+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -879,11 +879,20 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270101170000 +0000" stop="20270101190700 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11. epizode</title>
-    <desc lang="lv">28.12.26</desc>
+  <programme channel="tj-live" start="20270101170000 +0000" stop="20270101183800 +0000">
+    <title lang="lv">Latvijas Basketbola Užavas kauss 1/8 fināls: BK Bauska - VEF Rīga</title>
+    <desc lang="lv">27.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20270101183800 +0000" stop="20270101190700 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270101190700 +0000" stop="20270101212800 +0000">
@@ -919,10 +928,13 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270102000100 +0000" stop="20270102021800 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11. epizode</title>
-    <desc lang="lv">28.12.26</desc>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - TalTech/Alexela</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">22.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <country>Estonia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270102021800 +0000" stop="20270102022800 +0000">
@@ -964,10 +976,13 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270102062700 +0000" stop="20270102084500 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11. epizode</title>
-    <desc lang="lv">28.12.26</desc>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: Latvijas Universitāte - TalTech/Alexela</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">22.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <country>Estonia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270102084500 +0000" stop="20270102090500 +0000">
@@ -1041,8 +1056,9 @@
     <live />
   </programme>
   <programme channel="tj-live" start="20270102193600 +0000" stop="20270102214200 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11. epizode</title>
-    <desc lang="lv">28.12.26</desc>
+    <title lang="lv">FIBA Eiropas kauss: VEF Rīga - Fribourg Olympic Basket</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">23.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
@@ -1119,10 +1135,13 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270103085400 +0000" stop="20270103110600 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11. epizode</title>
-    <desc lang="lv">28.12.26</desc>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: BK Liepāja - BK Ogre</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">22.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <country>Estonia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270103110600 +0000" stop="20270103112000 +0000">
@@ -1245,10 +1264,13 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270104040000 +0000" stop="20270104060700 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11. epizode</title>
-    <desc lang="lv">28.12.26</desc>
+    <title lang="lv">Latvijas - Igaunijas basketbola līga: Rīgas Zeļļi - Tartu Ülikool Maks &amp; Moorits</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">26.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <country>Estonia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270104060700 +0000" stop="20270104062700 +0000">
@@ -1353,8 +1375,9 @@
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270104211300 +0000" stop="20270104232000 +0000">
-    <title lang="lv">Hokeja Nedēļas apskats: "Iemetiens" 11. epizode</title>
-    <desc lang="lv">28.12.26</desc>
+    <title lang="lv">FIBA Eiropas kauss: VEF Rīga - Fribourg Olympic Basket</title>
+    <sub-title lang="lv">Regulārā sezona 2026/2027</sub-title>
+    <desc lang="lv">23.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
     <previously-shown />
