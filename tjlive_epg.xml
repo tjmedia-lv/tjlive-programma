@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-29T04:01:46+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-29T21:32:34+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -513,7 +513,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261231040000 +0000" stop="20261231053900 +0000">
+  <programme channel="tj-live" start="20261231040000 +0000" stop="20261231061700 +0000">
     <title lang="lv">Latvijas Užavas Kauss Basketbolā 1/8 fināls: Kandavas Anzāģe/Turība - BK Liepāja</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -521,7 +521,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261231053900 +0000" stop="20261231062900 +0000">
+  <programme channel="tj-live" start="20261231061700 +0000" stop="20261231062900 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -621,7 +621,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261231210900 +0000" stop="20261231231400 +0000">
+  <programme channel="tj-live" start="20261231210900 +0000" stop="20261231232500 +0000">
     <title lang="lv">Latvijas Užavas Kauss Basketbolā 1/8 fināls: Kandavas Anzāģe/Turība - BK Liepāja</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -629,7 +629,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261231231400 +0000" stop="20261231233900 +0000">
+  <programme channel="tj-live" start="20261231232500 +0000" stop="20261231233900 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -701,7 +701,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270101080400 +0000" stop="20270101101000 +0000">
+  <programme channel="tj-live" start="20270101080400 +0000" stop="20270101102200 +0000">
     <title lang="lv">Latvijas Užavas Kauss Basketbolā 1/8 fināls: Kandavas Anzāģe/Turība - BK Liepāja</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -709,7 +709,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270101101000 +0000" stop="20270101103600 +0000">
+  <programme channel="tj-live" start="20270101102200 +0000" stop="20270101103600 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -791,7 +791,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270101233300 +0000" stop="20270102014000 +0000">
+  <programme channel="tj-live" start="20270101233300 +0000" stop="20270102015000 +0000">
     <title lang="lv">Latvijas Užavas Kauss Basketbolā 1/8 fināls: Kandavas Anzāģe/Turība - BK Liepāja</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -799,7 +799,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270102014000 +0000" stop="20270102020100 +0000">
+  <programme channel="tj-live" start="20270102015000 +0000" stop="20270102020100 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -873,7 +873,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270102110800 +0000" stop="20270102131300 +0000">
+  <programme channel="tj-live" start="20270102110800 +0000" stop="20270102132500 +0000">
     <title lang="lv">Latvijas Užavas Kauss Basketbolā 1/8 fināls: Kandavas Anzāģe/Turība - BK Liepāja</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -881,7 +881,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270102131300 +0000" stop="20270102133900 +0000">
+  <programme channel="tj-live" start="20270102132500 +0000" stop="20270102133900 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -939,7 +939,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270103000400 +0000" stop="20270103020900 +0000">
+  <programme channel="tj-live" start="20270103000400 +0000" stop="20270103022100 +0000">
     <title lang="lv">Latvijas Užavas Kauss Basketbolā 1/8 fināls: Kandavas Anzāģe/Turība - BK Liepāja</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -947,7 +947,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270103020900 +0000" stop="20270103023000 +0000">
+  <programme channel="tj-live" start="20270103022100 +0000" stop="20270103023000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -986,7 +986,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270103062900 +0000" stop="20270103083500 +0000">
+  <programme channel="tj-live" start="20270103062900 +0000" stop="20270103084600 +0000">
     <title lang="lv">Latvijas Užavas Kauss Basketbolā 1/8 fināls: Kandavas Anzāģe/Turība - BK Liepāja</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -994,7 +994,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270103083500 +0000" stop="20270103090100 +0000">
+  <programme channel="tj-live" start="20270103084600 +0000" stop="20270103090100 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1097,7 +1097,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270104010500 +0000" stop="20270104024300 +0000">
+  <programme channel="tj-live" start="20270104010500 +0000" stop="20270104032300 +0000">
     <title lang="lv">Latvijas Užavas Kauss Basketbolā 1/8 fināls: Kandavas Anzāģe/Turība - BK Liepāja</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -1105,24 +1105,15 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270104024300 +0000" stop="20270104024800 +0000">
-    <title lang="lv">Mēneša spēļu labākie momenti</title>
-    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
-    <category lang="lv">sports</category>
-    <category lang="lv">Labākie momenti</category>
-    <country>Latvia</country>
-    <previously-shown />
-  </programme>
-  <programme channel="tj-live" start="20270104024800 +0000" stop="20270104034400 +0000">
-    <title lang="lv">TJ MEDIA Sporta sarunas</title>
-    <sub-title lang="lv">Uvis Balinskis par ceļu uz NHL, grūtībām un Latvijas izlasi</sub-title>
-    <desc lang="lv">Sarunas ar sportistiem un sporta cilvēkiem.</desc>
-    <category lang="lv">podkāsts</category>
+  <programme channel="tj-live" start="20270104032300 +0000" stop="20270104034900 +0000">
+    <title lang="lv">Projekts "Ceļš uz veselību"</title>
+    <sub-title lang="lv">Februāris</sub-title>
+    <desc lang="lv">Mārtiņš (26 gadi) piecu speciālistu vadībā dodas godīgā un emocionālā ceļojumā uz veselīgāku dzīvi un drošu svara samazināšanu.</desc>
+    <category lang="lv">raidījums</category>
     <episode-num system="xmltv_ns">.1.</episode-num>
-    <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270104034400 +0000" stop="20270104040000 +0000">
+  <programme channel="tj-live" start="20270104034900 +0000" stop="20270104040000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1148,7 +1139,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270104062700 +0000" stop="20270104083300 +0000">
+  <programme channel="tj-live" start="20270104062700 +0000" stop="20270104084400 +0000">
     <title lang="lv">Latvijas Užavas Kauss Basketbolā 1/8 fināls: Kandavas Anzāģe/Turība - BK Liepāja</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -1156,7 +1147,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270104083300 +0000" stop="20270104085400 +0000">
+  <programme channel="tj-live" start="20270104084400 +0000" stop="20270104085400 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1315,7 +1306,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270105085400 +0000" stop="20270105111100 +0000">
+  <programme channel="tj-live" start="20270105085400 +0000" stop="20270105111000 +0000">
     <title lang="lv">Latvijas Užavas Kauss Basketbolā 1/8 fināls: Kandavas Anzāģe/Turība - BK Liepāja</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -1323,7 +1314,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270105111100 +0000" stop="20270105112600 +0000">
+  <programme channel="tj-live" start="20270105111000 +0000" stop="20270105112600 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1391,7 +1382,7 @@
     <country>Estonia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270105211200 +0000" stop="20270105231900 +0000">
+  <programme channel="tj-live" start="20270105211200 +0000" stop="20270105232900 +0000">
     <title lang="lv">Latvijas Užavas Kauss Basketbolā 1/8 fināls: Kandavas Anzāģe/Turība - BK Liepāja</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -1399,11 +1390,18 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270105231900 +0000" stop="20270106021400 +0000">
-    <title lang="lv">„Precību tirgus atkal Tukumā”</title>
-    <sub-title lang="lv">Lieluzvedums festivālā „Tiekamies Tukumā”</sub-title>
-    <desc lang="lv">Vērienīgs uzvedums Durbes estrādē (20.07.2024) par vēsturisko Tukuma precību tirgu, kurā piedalās vairāk nekā 1400 koristu, dejotāju, amatnieku un aktieru. Režisors Reinis Suhanovs.</desc>
+  <programme channel="tj-live" start="20270105232900 +0000" stop="20270106004500 +0000">
+    <title lang="lv">Irlava/Tukums: sezonas filma 2025/2026</title>
+    <desc lang="lv">Dokumentāls stāsts par florbola kluba Irlava/Tukums sieviešu komandu Latvijas čempionāta 1. līgā 2025/2026 sezonā.</desc>
     <category lang="lv">raidījums</category>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20270106004500 +0000" stop="20270106021400 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
+    <country>Latvia</country>
     <previously-shown />
   </programme>
   <programme channel="tj-live" start="20270106021400 +0000" stop="20270106035100 +0000">
