@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-29T22:02:35+00:00">
+<tv generator-info-name="tJ MEDIA eters" date-created="2026-12-30T00:31:46+00:00">
   <channel id="tj-live">
     <display-name>TJ LIVE</display-name>
   </channel>
@@ -291,7 +291,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261230231000 +0000" stop="20261231011600 +0000">
+  <programme channel="tj-live" start="20261230231000 +0000" stop="20261231011500 +0000">
     <title lang="lv">Latvijas basketbola Užavas kausa 1/8fināls: Gulbenes Buki/BJSS - BK Ogre</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -299,7 +299,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261231011600 +0000" stop="20261231013600 +0000">
+  <programme channel="tj-live" start="20261231011500 +0000" stop="20261231013600 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -381,7 +381,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261231103300 +0000" stop="20261231124000 +0000">
+  <programme channel="tj-live" start="20261231103300 +0000" stop="20261231123800 +0000">
     <title lang="lv">Latvijas basketbola Užavas kausa 1/8fināls: Gulbenes Buki/BJSS - BK Ogre</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -389,7 +389,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261231124000 +0000" stop="20261231130100 +0000">
+  <programme channel="tj-live" start="20261231123800 +0000" stop="20261231130100 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -455,7 +455,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20261231233900 +0000" stop="20270101014600 +0000">
+  <programme channel="tj-live" start="20261231233900 +0000" stop="20270101014400 +0000">
     <title lang="lv">Latvijas basketbola Užavas kausa 1/8fināls: Gulbenes Buki/BJSS - BK Ogre</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -463,7 +463,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270101014600 +0000" stop="20270101020700 +0000">
+  <programme channel="tj-live" start="20270101014400 +0000" stop="20270101020700 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -535,7 +535,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270101103600 +0000" stop="20270101124300 +0000">
+  <programme channel="tj-live" start="20270101103600 +0000" stop="20270101124100 +0000">
     <title lang="lv">Latvijas basketbola Užavas kausa 1/8fināls: Gulbenes Buki/BJSS - BK Ogre</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -543,7 +543,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270101124300 +0000" stop="20270101130400 +0000">
+  <programme channel="tj-live" start="20270101124100 +0000" stop="20270101130400 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -741,7 +741,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270102213700 +0000" stop="20270102234300 +0000">
+  <programme channel="tj-live" start="20270102213700 +0000" stop="20270102234100 +0000">
     <title lang="lv">Latvijas basketbola Užavas kausa 1/8fināls: Gulbenes Buki/BJSS - BK Ogre</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -749,7 +749,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270102234300 +0000" stop="20270103000400 +0000">
+  <programme channel="tj-live" start="20270102234100 +0000" stop="20270103000400 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -788,7 +788,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270103040000 +0000" stop="20270103053900 +0000">
+  <programme channel="tj-live" start="20270103040000 +0000" stop="20270103060500 +0000">
     <title lang="lv">Latvijas basketbola Užavas kausa 1/8fināls: Gulbenes Buki/BJSS - BK Ogre</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -796,7 +796,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270103053900 +0000" stop="20270103062900 +0000">
+  <programme channel="tj-live" start="20270103060500 +0000" stop="20270103062900 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -991,7 +991,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270104113100 +0000" stop="20270104134200 +0000">
+  <programme channel="tj-live" start="20270104113100 +0000" stop="20270104133600 +0000">
     <title lang="lv">Latvijas basketbola Užavas kausa 1/8fināls: Gulbenes Buki/BJSS - BK Ogre</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -999,7 +999,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270104134200 +0000" stop="20270104140200 +0000">
+  <programme channel="tj-live" start="20270104133600 +0000" stop="20270104140200 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1042,11 +1042,19 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270104190600 +0000" stop="20270104211300 +0000">
+  <programme channel="tj-live" start="20270104190600 +0000" stop="20270104211000 +0000">
     <title lang="lv">Latvijas basketbola Užavas kausa 1/8fināls: Gulbenes Buki/BJSS - BK Ogre</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
     <category lang="lv">Atkārtojums</category>
+    <country>Latvia</country>
+    <previously-shown />
+  </programme>
+  <programme channel="tj-live" start="20270104211000 +0000" stop="20270104211300 +0000">
+    <title lang="lv">Mēneša spēļu labākie momenti</title>
+    <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
+    <category lang="lv">sports</category>
+    <category lang="lv">Labākie momenti</category>
     <country>Latvia</country>
     <previously-shown />
   </programme>
@@ -1108,7 +1116,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270105062700 +0000" stop="20270105083300 +0000">
+  <programme channel="tj-live" start="20270105062700 +0000" stop="20270105083200 +0000">
     <title lang="lv">Latvijas basketbola Užavas kausa 1/8fināls: Gulbenes Buki/BJSS - BK Ogre</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -1116,7 +1124,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270105083300 +0000" stop="20270105085400 +0000">
+  <programme channel="tj-live" start="20270105083200 +0000" stop="20270105085400 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
@@ -1157,7 +1165,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270105134800 +0000" stop="20270105155800 +0000">
+  <programme channel="tj-live" start="20270105134800 +0000" stop="20270105155200 +0000">
     <title lang="lv">Latvijas basketbola Užavas kausa 1/8fināls: Gulbenes Buki/BJSS - BK Ogre</title>
     <desc lang="lv">29.12.26</desc>
     <category lang="lv">sports</category>
@@ -1165,7 +1173,7 @@
     <country>Latvia</country>
     <previously-shown />
   </programme>
-  <programme channel="tj-live" start="20270105155800 +0000" stop="20270105170000 +0000">
+  <programme channel="tj-live" start="20270105155200 +0000" stop="20270105170000 +0000">
     <title lang="lv">Mēneša spēļu labākie momenti</title>
     <desc lang="lv">FIBA Eiropas kausa, Latvijas-Igaunijas basketbola līgas, ELVI florbola līgas u.c. spēļu labākie momenti.</desc>
     <category lang="lv">sports</category>
